@@ -7,7 +7,7 @@
 <p align="center">
   📍 Rio de Janeiro, Brasil
 </p>
----
+
 
 ## Sobre mim
 
@@ -102,3 +102,8 @@ Aplicação full-stack para gerenciamento de despesas, contas recorrentes, venci
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
+---
+
+## Idiomas
+
+- Inglês — Intermediário (em formação)
