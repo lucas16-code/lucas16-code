@@ -1,80 +1,101 @@
-<h1 align="center">👋 Olá, eu sou o Lucas Fonte</h1>
+<h1 align="center">Lucas Fonte</h1>
 
 <p align="center">
-  Bem-vindo ao meu perfil no GitHub
+  Software Development | Data Analytics | Automation
 </p>
 
 <p align="center">
-  💻 Desenvolvedor Back-end em formação <br>
-  🎓 Análise e Desenvolvimento de Sistemas (Estácio) <br>
-  🔐 Focado em Cybersecurity (SOC Analyst) <br>
-  📍 Rio de Janeiro - RJ
+  📍 Rio de Janeiro, Brasil
 </p>
+---
+
+## Sobre mim
+
+Estudante de Análise e Desenvolvimento de Sistemas, com experiência profissional em Tecnologia da Informação, atuando no desenvolvimento de soluções, automação de processos e análise de dados.
+
+Utilizo tecnologia para transformar dados em informações estratégicas, solucionar problemas operacionais e apoiar a tomada de decisão.
+
+Tenho interesse em desenvolvimento back-end, engenharia de dados, inteligência de negócios e segurança da informação.
 
 ---
 
-## 🚀 Sobre mim
+## Áreas de atuação
 
-Desenvolvedor Back-end em formação com foco em Python e conhecimento em JavaScript e C#.  
-Focado em segurança da informação e no desenvolvimento de projetos reais.
-
----
-
-## 📚 Minha linha de estudo
-
-- 💻 Back-end com Python e FastAPI
-- 🌐 Desenvolvimento Web com HTML, CSS, JavaScript e React
-- 🛢️ Banco de Dados com PostgreSQL
-- 🔐 Segurança da Informação com foco em SOC e análise de ameaças
+- Desenvolvimento de sistemas e APIs REST
+- Processamento e transformação de dados (ETL)
+- Análise de dados e Business Intelligence
+- Automação de processos
+- Simulação de cenários estratégicos
+- Otimização de processos operacionais
+- Bancos de dados relacionais
 
 ---
 
-## 🛠️ Skills
+## Tecnologias e ferramentas
 
-### 💻 Linguagens
+### Linguagens
+
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
 </p>
 
-### 🌐 Front-end
+### Dados e Business Intelligence
+
 <p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+</p>
+
+### Desenvolvimento Web
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 </p>
 
-### ⚙️ Back-end
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-</p>
+### Banco de Dados e Infraestrutura
 
-### 🛢️ Banco de Dados
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
-
-### 🧰 Ferramentas
-<p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
 ---
 
-## 🧾 Certificações
+## Projetos em destaque
 
-<p>
-  <img src="https://img.shields.io/badge/CCNA-Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CyberOps-Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cyber%20Threat%20Management-Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
-</p>
+### Pipeline de Dados e Inteligência Comercial
+
+Solução para processamento, tratamento, validação e consolidação de dados de vendas, incluindo análises comerciais, simulações de cenários estratégicos e visualização de indicadores.
+
+**Tecnologias:** Python, Pandas, NumPy e Power BI.
+
+[Visualizar repositório](https://github.com/lucas16-code/pipeline-dados-vendas)
+
+### Sistema de Controle de Contas
+
+Aplicação full-stack para gerenciamento de despesas, contas recorrentes, vencimentos e pagamentos, utilizando arquitetura cliente-servidor e API REST.
+
+**Tecnologias:** Python, FastAPI, React, PostgreSQL e Docker.
 
 ---
 
-## 📫 Contato
+## Formação complementar
+
+### Cisco Networking Academy
+
+- CCNA: Introduction to Networks
+- CyberOps Associate
+- Cyber Threat Management
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucasfonte16/">
